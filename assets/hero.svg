@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aryan Kahar</title>
+  <desc id="desc">Aryan Kahar. Systems programming, Rust, developer tools, AI infrastructure. Mumbai, India. aryankahar31.xyz</desc>
+
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1b1b1b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="84%" cy="34%" r="52%">
+      <stop offset="0" stop-color="#e6ff00" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#e6ff00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="#0a0a0a"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#e6ff00">
+    <circle cx="987" cy="168" r="112" stroke-opacity="0.10"/>
+    <circle cx="987" cy="168" r="76" stroke-opacity="0.16"/>
+    <circle cx="987" cy="168" r="40" stroke-opacity="0.26"/>
+    <path d="M987 36V300M855 168H1119" stroke-opacity="0.10"/>
+    <path d="M987 152V184M971 168H1003" stroke-opacity="0.45"/>
+  </g>
+  <circle cx="987" cy="168" r="4" fill="#e6ff00"/>
+
+  <text x="80" y="100" fill="#8a8a8a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3">$ whoami</text>
+  <text x="80" y="196" fill="#f5f5f5" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="90" font-weight="800" letter-spacing="-3">ARYAN KAHAR</text>
+  <rect x="80" y="222" width="96" height="4" fill="#e6ff00"/>
+  <text x="80" y="270" fill="#a6a6a6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.9">SYSTEMS PROGRAMMING / RUST / DEVELOPER TOOLS / AI INFRASTRUCTURE</text>
+
+  <text x="80" y="322" fill="#6e6e6e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">MUMBAI, IN — 19.0760° N / 72.8777° E</text>
+  <text x="1120" y="322" fill="#e6ff00" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">ARYAN KAHAR31.XYZ</text>
+  <text x="1120" y="100" fill="#8a8a8a" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">PORTFOLIO / 2026</text>
+</svg>
