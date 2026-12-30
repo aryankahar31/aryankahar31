@@ -28,7 +28,7 @@ I'm a Computer Science student in Mumbai and co-founder at ALIENXCODE, working a
 
 ## Selected Work
 
-### [Runx](https://github.com/aryankahar31/runx) <sub>`RUST` · `CLI` · `v0.7.2`</sub>
+### [Runx](https://github.com/aryankahar31/runx) <sub>`RUST` · `CLI` · `v0.7.3`</sub>
 
 A universal project launcher with portable runtimes. Runx detects the versions a project already declares, verifies downloads with SHA-256, caches them in `~/.runx`, and runs every command with an isolated `PATH` — no global Node, Python, Go, Bun, Deno, or Java installs.
 
@@ -63,6 +63,20 @@ An interactive engine for recursion, memoization, and tabulation, with a navigab
 Serverless peer-to-peer chat with encrypted WebRTC transport, file sharing, voice notes, typing indicators, and no backend or database.
 
 More experiments on [GitHub](https://github.com/aryankahar31?tab=repositories).
+
+## Engineering & Open Source
+
+**Release engineering for Runx** — [v0.7.3](https://github.com/aryankahar31/runx/releases/tag/v0.7.3) ships five platform archives built from a cross-compiled CI matrix, each with a SHA-256 checksum and a keyless [Sigstore](https://github.com/aryankahar31/runx/blob/main/.github/workflows/release.yml) cosign bundle, plus a signed combined `SHA256SUMS` manifest. Published to [GitHub Releases](https://github.com/aryankahar31/runx/releases), [crates.io](https://crates.io/crates/runx-launcher), [npm](https://www.npmjs.com/package/runx-launcher), and a [Homebrew tap](https://github.com/aryankahar31/homebrew-tap).
+
+**Merged upstream — [Meshery](https://github.com/meshery/meshery) (CNCF)** — [PR #27106](https://github.com/meshery/meshery/pull/27106) fixed the Local Provider dropping environment metadata on create, with a regression test covering the persistence path.
+
+**Bugs found and reported upstream** — defects I reproduced and reported with root-cause analysis in [Meshery #27113](https://github.com/meshery/meshery/issues/27113) (success returned for status updates to nonexistent events), [Pydantic #14708](https://github.com/pydantic/pydantic/issues/14708) (dict key pattern constraints omitted from generated JSON Schema), and [Helm #33204](https://github.com/helm/helm/issues/33204) (release query succeeds silently when every matching Secret fails to decode).
+
+**Open upstream work** — [Meshery PR #27169](https://github.com/meshery/meshery/pull/27169) makes bulk event-status updates report not-found instead of a false success; CI green, awaiting maintainer review. [Runx on Up For Grabs](https://github.com/up-for-grabs/up-for-grabs.net/pull/6964) is submitted and pending.
+
+**Contributor onboarding** — Runx is listed on [CodeTriage](https://www.codetriage.com/aryankahar31/runx) with scoped `good first issue` and `help wanted` entries: [#89](https://github.com/aryankahar31/runx/issues/89) (contributor quickstart), [#90](https://github.com/aryankahar31/runx/issues/90) (CRLF in `SHA256SUMS` breaks `shasum -c` on Windows archives), [#93](https://github.com/aryankahar31/runx/issues/93) (missing hint for misplaced `--locked`).
+
+**Hackathons** — participated in [ETHGlobal Mumbai 2026](https://ethglobal.com/events/mumbai) and the Paytm Build for India AI Hackathon, Mumbai ([participation certificate](https://devsemble.com/certificate/PAYTMBUI-BE4B985B83)).
 
 ## Stack
 
